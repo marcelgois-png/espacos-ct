@@ -1,6 +1,8 @@
-# Espaços do CT
+# Gestão de Espaços do CT
 
-Portal dos espaços do Centro de Tecnologia da UFPB: blocos, salas, plantas por pavimento, setores, pessoas, aulas e demandas por espaço. Protótipo da Direção do CT, no padrão dos portais do CT.
+Protótipo do app de gestão dos espaços do Centro de Tecnologia da UFPB: blocos, salas, plantas por pavimento, setores, pessoas, aulas e demandas por espaço. Protótipo da Direção do CT, no padrão dos painéis do CT.
+
+O menu é organizado em grupos (Espaços, Organização, Uso e ocupação, Demandas), e as telas ainda não construídas aparecem como "A criar". Os filtros de cada tela se filtram entre si: cada lista só oferece as opções que ainda têm resultado. As anotações de conferência só funcionam na versão aberta no Claude e não aparecem aqui.
 
 Página: https://marcelgois-png.github.io/espacos-ct/
 
